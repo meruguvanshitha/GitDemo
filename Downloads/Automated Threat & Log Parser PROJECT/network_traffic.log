@@ -1,0 +1,100 @@
+2026-06-12 14:00:00 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:00:24 INFO [IP: 10.0.0.15] User login successful.
+2026-06-12 14:00:28 INFO [IP: 192.168.1.105] User login successful.
+2026-06-12 14:00:18 INFO [IP: 172.16.0.4] User login successful.
+2026-06-12 14:01:36 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:01:40 WARNING [IP: 192.168.1.55] Failed login attempt detected.
+2026-06-12 14:00:42 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:03:09 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:01:04 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:00:45 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:03:50 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:02:45 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:05:36 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:04:20 INFO [IP: 192.168.1.201] User login successful.
+2026-06-12 14:01:52 INFO [IP: 10.0.0.15] User login successful.
+2026-06-12 14:01:45 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:02:24 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:04:49 INFO [IP: 192.168.1.55] User login successful.
+2026-06-12 14:07:30 INFO [IP: 192.168.1.201] User login successful.
+2026-06-12 14:07:55 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:07:20 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:04:54 INFO [IP: 172.16.0.4] User login successful.
+2026-06-12 14:05:08 INFO [IP: 172.16.0.4] User login successful.
+2026-06-12 14:10:21 INFO [IP: 172.16.0.4] User login successful.
+2026-06-12 14:09:12 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:07:55 INFO [IP: 172.16.0.4] User login successful.
+2026-06-12 14:05:38 WARNING [IP: 192.168.1.55] Failed login attempt detected.
+2026-06-12 14:13:30 INFO [IP: 192.168.1.105] User login successful.
+2026-06-12 14:11:12 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:13:03 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:14:30 INFO [IP: 192.168.1.201] User login successful.
+2026-06-12 14:06:43 INFO [IP: 192.168.1.55] User login successful.
+2026-06-12 14:05:20 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:08:15 INFO [IP: 192.168.1.105] User login successful.
+2026-06-12 14:09:04 WARNING [IP: 192.168.1.201] Failed login attempt detected.
+2026-06-12 14:09:20 INFO [IP: 192.168.1.55] User login successful.
+2026-06-12 14:10:48 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:16:02 INFO [IP: 192.168.1.201] User login successful.
+2026-06-12 14:17:06 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:13:00 WARNING [IP: 10.0.0.15] Failed login attempt detected.
+2026-06-12 14:06:00 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:09:34 WARNING [IP: 192.168.1.201] Failed login attempt detected.
+2026-06-12 14:07:00 WARNING [IP: 192.168.1.55] Failed login attempt detected.
+2026-06-12 14:20:47 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:11:44 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:19:30 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:16:52 INFO [IP: 10.0.0.15] User login successful.
+2026-06-12 14:14:53 WARNING [IP: 192.168.1.201] Failed login attempt detected.
+2026-06-12 14:16:00 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:21:14 INFO [IP: 10.0.0.15] User login successful.
+2026-06-12 14:15:50 INFO [IP: 10.0.0.15] User login successful.
+2026-06-12 14:21:15 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:17:20 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:22:05 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:05:24 INFO [IP: 10.0.0.15] User login successful.
+2026-06-12 14:27:30 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:16:48 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:16:09 WARNING [IP: 10.0.0.15] Failed login attempt detected.
+2026-06-12 14:10:38 WARNING [IP: 10.0.0.15] Failed login attempt detected.
+2026-06-12 14:18:41 INFO [IP: 172.16.0.4] User login successful.
+2026-06-12 14:19:00 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:30:30 INFO [IP: 172.16.0.4] User login successful.
+2026-06-12 14:19:38 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:19:57 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:26:40 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:31:25 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:13:12 WARNING [IP: 192.168.1.55] Failed login attempt detected.
+2026-06-12 14:21:13 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:26:04 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:24:09 INFO [IP: 192.168.1.105] User login successful.
+2026-06-12 14:11:40 INFO [IP: 10.0.0.15] User login successful.
+2026-06-12 14:31:57 INFO [IP: 192.168.1.201] User login successful.
+2026-06-12 14:32:24 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:10:57 WARNING [IP: 192.168.1.201] Failed login attempt detected.
+2026-06-12 14:22:12 INFO [IP: 172.16.0.4] User login successful.
+2026-06-12 14:26:15 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:10:08 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:10:16 INFO [IP: 10.0.0.15] User login successful.
+2026-06-12 14:22:06 WARNING [IP: 192.168.1.201] Failed login attempt detected.
+2026-06-12 14:11:51 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:14:40 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:31:03 WARNING [IP: 192.168.1.105] Failed login attempt detected.
+2026-06-12 14:39:38 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:12:27 INFO [IP: 192.168.1.201] User login successful.
+2026-06-12 14:30:48 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:21:15 INFO [IP: 192.168.1.201] User login successful.
+2026-06-12 14:30:06 WARNING [IP: 192.168.1.201] Failed login attempt detected.
+2026-06-12 14:31:54 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:42:32 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:22:15 INFO [IP: 172.16.0.4] User login successful.
+2026-06-12 14:22:30 INFO [IP: 192.168.1.105] User login successful.
+2026-06-12 14:30:20 WARNING [IP: 192.168.1.201] Failed login attempt detected.
+2026-06-12 14:36:48 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:23:15 WARNING [IP: 172.16.0.4] Failed login attempt detected.
+2026-06-12 14:12:32 WARNING [IP: 192.168.1.201] Failed login attempt detected.
+2026-06-12 14:07:55 INFO [IP: 10.0.0.15] User login successful.
+2026-06-12 14:41:36 ERROR [IP: 172.16.0.4] Database authentication failure! Blocked packet.
+2026-06-12 14:08:05 WARNING [IP: 192.168.1.201] Failed login attempt detected.
+2026-06-12 14:13:04 INFO [IP: 192.168.1.55] User login successful.
+2026-06-12 14:34:39 WARNING [IP: 192.168.1.55] Failed login attempt detected.
